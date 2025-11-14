@@ -1,0 +1,22 @@
+export const MoIdpRepo = {
+  usernameInput: '#username',
+  passwordInput: '#plaintextPassword',
+  loginButton: '#loginbutton',
+  greetingMessage: '[data-testid="greeting-message"]',
+  sidebarIdpLink: '[data-testid="sidebar-identity-provider-link"]',
+  addConnectionButton: '[data-testid="add-connection-button"]',
+  idpTypeSelect: '[data-testid="idp-type-select"]',
+  searchIdpSource: '#searchIdpSource',
+  oauthIdpCard: '[data-testid="oauth-provider-oauth-idp-card"]',
+  oauthCallbackCopyBtn: '[data-testid="oauthcallbackurl-copy-btn"]',
+  oauthCallbackInput: '[data-testid="oauthcallbackurl-input"]',
+  profileLink: '[data-testid="profile-link"]',
+  signoutLink: '[data-testid="signout-link"]',
+  clientIdInput: '[data-testid="clientid-input"]',
+  clientSecretInput: '[data-testid="clientsecret-input"]',
+  authorizeEndpointInput: '[data-testid="authorizeendpoint-input"]',
+  tokenEndpointInput: '[data-testid="tokenendpoint-input"]',
+  userInfoEndpointInput: '[data-testid="userinfoendpoint-input"]',
+  scopeInput: '[data-testid="scope-input"]',
+  saveButton: '[data-testid="save-button"]'
+};
